@@ -209,7 +209,7 @@ VS Code offers to install the **C/C++ Extension Pack** (publisher Microsoft). Ac
 
 The pack includes CMake Tools. When it asks for a kit, choose **GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)**, the MSYS2 compiler the course uses. Don't choose **[Scan for kits]** or **[Unspecified]**, since they can select a different compiler.
 
-CMake Tools may report that it activated the runner's project in `lesson-runner`. That message is informational, and you can dismiss it.
+CMake Tools may ask you to choose a `CMakeLists.txt` the first time you open the repository. Choose **[Don't Show Again]** at the bottom of that list, so it doesn't ask again in this folder. The message that says it activated the project in `lesson-runner` is informational.
 
 Restart VS Code after `setup.ps1` has run, so it picks up the MSYS2 folder on your user PATH.
 
